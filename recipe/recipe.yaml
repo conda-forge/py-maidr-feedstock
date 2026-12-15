@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "1.29.0"
+  version: "2.0.0"
   summary: Multimodal Access and Interactive Data Representations
   python_check_max: "3.14"
 
@@ -13,10 +13,10 @@ recipe:
 source:
   - target_directory: dist
     url: https://files.pythonhosted.org/packages/source/m/maidr/maidr-${{ version }}.tar.gz
-    sha256: 32405de265ece7d2d7600c162ea7af5260d1544801184a4192e4d21284465b35
+    sha256: 245660bd7573e4834e7a141c19346b9193bf9bf7500185956d4cb308ee21a3ab
   - target_directory: src
     url: https://github.com/xability/py-maidr/archive/refs/tags/v${{ version }}.tar.gz
-    sha256: 47f1320baf7d0427245339af98a9ec1ad5420bf6d7dd092a31dbf586a34ef938
+    sha256: dd0173faee5bb2e0c7760093f961e80663972255eab2e6835f9956d2b8348dfd
 
 build:
   number: 0
