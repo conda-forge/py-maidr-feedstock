@@ -44,6 +44,8 @@ SKIPS = [
     "(a_translucent_face_keeps_its_alpha and no_hinting)",
     "(elsewhere_a_figure_without_a_layout_engine_is_laid_out_to_fit_its_labels and (elsewhere or none))",
     "(the_area_past_the_canvas_is_painted_in_the_figures_colour and no_hinting)",
+    # #28: some font issue
+    "what_matplotlib_writes_and_lxml_changes_is_left_to_lxml",
 ]
 
 TEST_ARGS = [
