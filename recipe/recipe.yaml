@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "2.0.0"
+  version: "2.1.0"
   summary: Multimodal Access and Interactive Data Representations
   python_check_max: "3.14"
 
@@ -13,10 +13,10 @@ recipe:
 source:
   - target_directory: dist
     url: https://files.pythonhosted.org/packages/source/m/maidr/maidr-${{ version }}.tar.gz
-    sha256: 245660bd7573e4834e7a141c19346b9193bf9bf7500185956d4cb308ee21a3ab
+    sha256: a3690a3b52609fb91bb23e6474a6c3d17f804b152e44cc3c601c5a7b08a5b7b6
   - target_directory: src
     url: https://github.com/xability/py-maidr/archive/refs/tags/v${{ version }}.tar.gz
-    sha256: dd0173faee5bb2e0c7760093f961e80663972255eab2e6835f9956d2b8348dfd
+    sha256: ec8482411178073ed2e9c2b859a0678e8fbb020d5af3a2814e3364bb1cc21377
 
 build:
   number: 0
@@ -39,15 +39,17 @@ outputs:
       run:
         - htmltools >=0.5
         - lxml >=5.1.0
-        - matplotlib-base >=3.8
-        - mplfinance >=0.12.10b0
         - numpy >=1.26
         - python >=${{ python_min }}
         - scipy >=1.11
-        - seaborn-base >=0.13
         - wrapt >=1.16.0,<2
+        # fails to import without
+        - matplotlib-base >=3.8
       run_constraints:
+        - mplfinance >=0.12.10b0
+        - seaborn-base >=0.13
         - statsmodels >=0.14.4
+        - scikit-learn >=1.3
     tests:
       - package_contents:
           strict: true
@@ -153,8 +155,8 @@ outputs:
       run:
         - ${{ pin_subpackage("py-maidr", exact=True) }}
         - flask >=3.0.0
-        - seaborn-base
         # constraint above
+        - seaborn-base
         - statsmodels
     tests:
       - python:
@@ -201,14 +203,17 @@ outputs:
             # [browser]
             - playwright-python >=1.40
             # more [extras], not yet captured as sub-packages until extras CEP resolves
-            - networkx >=3.0
-            - tensorboard >=2.12
-            - wandb >=0.16
-            - plotnine >=0.13
+            - bokeh >=3.1
             - gradio >=5.0
             - mlflow >=2.0
+            - mplfinance
+            - networkx >=3.0
+            - plotnine >=0.13
+            - scikit-learn
+            - tensorboard >=2.12
+            - wandb >=0.16
+            - wordcloud >=1.9
             - xlsxwriter >=3.0
-            - scikit-learn >=1.3
             # uses deprecated assumptions in test, using version from `uv.lock`
             #   AttributeError: module 'plotly.graph_objects' has no attribute 'Scattermapbox'
             - plotly 6.7.0.*

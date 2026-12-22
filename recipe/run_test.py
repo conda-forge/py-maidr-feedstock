@@ -46,6 +46,8 @@ SKIPS = [
     "(the_area_past_the_canvas_is_painted_in_the_figures_colour and no_hinting)",
     # #28: some font issue
     "what_matplotlib_writes_and_lxml_changes_is_left_to_lxml",
+    # #29: don't need to check uv.lock
+    "the_pandas_extras_are_the_ones_the_lock_says",
 ]
 
 TEST_ARGS = [
