@@ -43,8 +43,9 @@ outputs:
         - python >=${{ python_min }}
         - scipy >=1.11
         - wrapt >=1.16.0,<2
-      run_constraints:
+        # fails to import without
         - matplotlib-base >=3.8
+      run_constraints:
         - mplfinance >=0.12.10b0
         - seaborn-base >=0.13
         - statsmodels >=0.14.4
@@ -155,7 +156,6 @@ outputs:
         - ${{ pin_subpackage("py-maidr", exact=True) }}
         - flask >=3.0.0
         # constraint above
-        - matplotlib-base
         - seaborn-base
         - statsmodels
     tests:
