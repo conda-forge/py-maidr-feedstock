@@ -9,7 +9,7 @@ About py-maidr
 
 Home: https://pypi.org/project/maidr
 
-Package license: GPL-3.0-or-later
+Package license: MIT
 
 Summary: Multimodal Access and Interactive Data Representations
 
@@ -22,7 +22,7 @@ About py-maidr-with-all
 
 Home: https://pypi.org/project/maidr
 
-Package license: GPL-3.0-or-later
+Package license: MIT
 
 Summary: Multimodal Access and Interactive Data Representations (with all [extras])
 
@@ -35,7 +35,7 @@ About py-maidr-with-altair
 
 Home: https://pypi.org/project/maidr
 
-Package license: GPL-3.0-or-later
+Package license: MIT
 
 Summary: Multimodal Access and Interactive Data Representations (with [altair])
 
@@ -48,7 +48,7 @@ About py-maidr-with-jupyter
 
 Home: https://pypi.org/project/maidr
 
-Package license: GPL-3.0-or-later
+Package license: MIT
 
 Summary: Multimodal Access and Interactive Data Representations (with [jupyter])
 
@@ -61,7 +61,7 @@ About py-maidr-with-plotly
 
 Home: https://pypi.org/project/maidr
 
-Package license: GPL-3.0-or-later
+Package license: MIT
 
 Summary: Multimodal Access and Interactive Data Representations (with [plotly])
 
@@ -74,7 +74,7 @@ About py-maidr-with-shiny
 
 Home: https://pypi.org/project/maidr
 
-Package license: GPL-3.0-or-later
+Package license: MIT
 
 Summary: Multimodal Access and Interactive Data Representations (with [shiny])
 
@@ -87,7 +87,7 @@ About py-maidr-with-streamlit
 
 Home: https://pypi.org/project/maidr
 
-Package license: GPL-3.0-or-later
+Package license: MIT
 
 Summary: Multimodal Access and Interactive Data Representations (with [streamlit])
 
@@ -100,7 +100,7 @@ About py-maidr-with-visualization
 
 Home: https://pypi.org/project/maidr
 
-Package license: GPL-3.0-or-later
+Package license: MIT
 
 Summary: Multimodal Access and Interactive Data Representations (with [visualization])
 
